@@ -1,0 +1,67 @@
+/* ─── LAYOUT ─────────────────────────── */
+.app-root {
+  display: flex;
+  min-height: 100vh;
+  transition: background var(--transition), color var(--transition);
+}
+
+/* ─── MAIN ─────────────────────────── */
+.main-content {
+  margin-left: var(--sidebar-w);
+  flex: 1;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.page-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 22px 32px;
+  border-bottom: 1px solid var(--border);
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  background: rgba(255,255,255,0.82);
+}
+
+.dark .page-header { background: rgba(26,26,24,0.82); }
+
+.page-title {
+  font-size: 19px;
+  font-weight: 600;
+  color: var(--text);
+  letter-spacing: -0.5px;
+}
+
+.page-sub {
+  font-size: 13px;
+  color: var(--text3);
+  margin-top: 2px;
+}
+
+.header-right { display: flex; align-items: center; gap: 10px; }
+
+.date-chip {
+  font-size: 12px;
+  color: var(--text3);
+  background: var(--surface2);
+  border: 1px solid var(--border);
+  padding: 6px 13px;
+  border-radius: 99px;
+  font-family: var(--mono);
+  letter-spacing: -0.3px;
+}
+
+.page-body { padding: 26px 32px; flex: 1; }
+
+/* ─── RESPONSIVE: LAYOUT ─────────────────────────── */
+@media (max-width: 768px) {
+  :root { --sidebar-w: 0px; }
+  .main-content { margin-left: 0; padding-bottom: 72px; }
+  .page-body { padding: 14px 16px; }
+  .page-header { padding: 14px 16px; }
+}

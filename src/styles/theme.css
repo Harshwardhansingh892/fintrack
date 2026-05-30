@@ -1,0 +1,39 @@
+/* ─── LIGHT MODE ─────────────────────────── */
+.light {
+  --bg: #f0ede8;
+  --surface: #ffffff;
+  --surface2: #f7f5f2;
+  --surface3: #edeae5;
+  --border: rgba(0,0,0,0.07);
+  --border-strong: rgba(0,0,0,0.12);
+  --text: #181715;
+  --text2: #635f59;
+  --text3: #a09c96;
+  --shadow-sm: 0 1px 3px rgba(0,0,0,0.06), 0 1px 2px rgba(0,0,0,0.04);
+  --shadow-md: 0 4px 16px rgba(0,0,0,0.08), 0 1px 4px rgba(0,0,0,0.04);
+  --shadow-lg: 0 12px 40px rgba(0,0,0,0.12), 0 2px 8px rgba(0,0,0,0.06);
+  --sidebar-bg: #18171a;
+  --sidebar-text: #b8b5af;
+  --sidebar-hover: rgba(255,255,255,0.05);
+  --sidebar-border: rgba(255,255,255,0.05);
+}
+
+/* ─── DARK MODE ─────────────────────────── */
+.dark {
+  --bg: #111110;
+  --surface: #1a1a18;
+  --surface2: #222220;
+  --surface3: #2a2a27;
+  --border: rgba(255,255,255,0.06);
+  --border-strong: rgba(255,255,255,0.1);
+  --text: #eeebe6;
+  --text2: #888480;
+  --text3: #504e4a;
+  --shadow-sm: 0 1px 3px rgba(0,0,0,0.3);
+  --shadow-md: 0 4px 16px rgba(0,0,0,0.4);
+  --shadow-lg: 0 12px 40px rgba(0,0,0,0.5);
+  --sidebar-bg: #0e0e0d;
+  --sidebar-text: #7a7874;
+  --sidebar-hover: rgba(255,255,255,0.04);
+  --sidebar-border: rgba(255,255,255,0.04);
+}
